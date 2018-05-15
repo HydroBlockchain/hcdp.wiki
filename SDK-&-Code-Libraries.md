@@ -1,6 +1,6 @@
 ## SDK & Code Libraries
 
-SDKs and Code Libraries are important to ease the integration of Hydro into existing applications. For instance, we have written JavaScript and Python SDKs for our Server-Side and Client-Side Raindrop products. Tools like these, that we feel enhance the functionality and decentralization of the Hydro ecosystem, are considered as part of this bounty.
+SDKs and Code Libraries are important to ease the integration of Hydro into existing applications. For instance, we have written [JavaScript](https://github.com/hydrogen-dev/raindrop-sdk-js) and [Python](https://github.com/hydrogen-dev/raindrop-sdk-python) SDKs for our Raindrop products. Tools like these, that we feel enhance the functionality and decentralization of the Hydro ecosystem, are considered as part of this bounty.
 
 ### Steps To Submit
 1. Head over to the [issues page](https://github.com/hydrogen-dev/hcdp/issues)
