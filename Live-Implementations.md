@@ -10,4 +10,4 @@ This section of HCDP is reserved for developers who implement awesome products a
 5. Fill out the pre-filled fields
 6. Press "Submit new issue"
 
-Once the post has been cleared as correctly submitted, it will be moved to [the content project board](https://github.com/hydrogen-dev/hcdp/projects/5). Here you will be able to track your submissions progress.
+Once the post has been cleared as correctly submitted, it will be moved to [the content project board](https://github.com/hydrogen-dev/hcdp/projects/4). Here you will be able to track your submissions progress.
