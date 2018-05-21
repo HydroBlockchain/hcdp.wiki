@@ -1,4 +1,4 @@
-# Welcome to the Hydro Community Development Program (HCDP) wiki!
+# Welcome to the Hydro Community Development Program (HCDP) Wiki!
 
 This is the new home for all community development submissions. We [introduced the HCDP](https://medium.com/hydrogen-api/introducing-the-hydro-community-development-program-d774909c67b8) in April 2018. 
 
