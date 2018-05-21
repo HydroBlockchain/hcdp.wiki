@@ -17,6 +17,4 @@ The quantities shown above represent the maximum amount of HYDRO that may be giv
 
 There is one page for every available submission type; each will walk you through the steps to submit your project.
 
-**If you have already submitted on our previous form *do not* resubmit your work**
-
-**Please only submit projects that you've completed or are actively developing. This is *not* a space for feedback or proposals.**
+**If you have already submitted on our previous form *do not* resubmit your work**. **Please only submit projects that you've completed or are actively developing. This is *not* a space for feedback or proposals.**
