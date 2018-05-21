@@ -1,6 +1,6 @@
 ## Integrations and Expansions
 
-While SDKs and Code Libraries facilitate processes within the Hydro ecosystem, integrations and expansions broaden the ecosystem as a whole. An example of this might be a wrapper that connects Hydro smart contracts to systems. 
+While SDKs and Code Libraries facilitate processes within the Hydro ecosystem, integrations and expansions broaden the ecosystem as a whole. An example of this might be a wrapper that connects Hydro smart contracts to systems. Here is an example of a [C# wrapper](https://github.com/rm-gthb/hydroapi.net) from a community member.
 
 Other examples would be third-party API integrations into the Hydrogen Atom or Hydro APIs, such as KYC APIs, document signing APIs, payment APIs, and more. Our engineering team will be working on an open architecture format to make this process simple and streamlined in the future.
 
