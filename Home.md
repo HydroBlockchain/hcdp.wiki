@@ -6,7 +6,7 @@ The end goal of the HCDP is to foster the growth, health, vibrancy, and __comple
 
 # Program Details
 
-The HCDP is a decentralized bounty program. __Any__ member of the HYDRO community can create development projects to be completed by others in the community. It is the responsibility of the project creator to clearly define their project, enumerate deliverables, manage submissions, and send out the rewarded HYDRO tokens upon successful completion. Example projects include: integrating HYDRO into open source projects and APIs, creating SDK libraries and other development tools, and creating new HYDRO documentation.
+The HCDP is a decentralized program. __Any__ member of the HYDRO community can create development projects to be completed by others in the community. It is the responsibility of the project creator to clearly define their project, enumerate deliverables, manage submissions, and send out the rewarded HYDRO tokens upon successful completion. Example projects include: integrating HYDRO into open source projects and APIs, creating SDK libraries and other development tools, and creating new HYDRO documentation.
 
 In total, HYDRO projects will account for **a maximum of 10%** of the total supply of HYDRO over the lifetime of the ecosystem. This will kickstart a free-flowing system of HYDRO development tasks powered by the community. 
 
