@@ -4,7 +4,7 @@ The Hydro Community Development Program is designed to go above and beyond typic
 
 The end goal of the HCDP is to foster the growth, health, vibrance, and __complete decentralization__ of the Hydro ecosystem. We hope to create a positive feedback loop for the members of the community to continually improve Hydro!
 
-All community members are eligible to participate, with the exception of the Hydro core team members listed below, who are not eligible to receive HYDRO grants under HCDP:
+All community members are eligible to participate, with the exception of the Hydro core team members listed below, who are not eligible to receive HYDRO token grants under HCDP:
 * Andy Chorlian
 * Anurag Angara
 * Matthew Kane
